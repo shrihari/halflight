@@ -3,29 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Halflight: Golden & Blue Hour</title>
-<meta name="description" content="Halflight tells you if tonight's light is worth going out for at your spots: golden hour, blue hour and the Milky Way, with the clouds checked.">
+<title>Halflight: Golden &amp; Blue Hour</title>
+<meta name="description" content="Is tonight's light worth going out for? Halflight works out golden hour, blue hour and dark-sky times at your spots, checks the clouds, and tells you in plain words.">
+<link rel="canonical" href="https://shrihari.me/halflight/">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0f1a" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6840501758">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Halflight">
+<meta property="og:title" content="Halflight: Golden &amp; Blue Hour">
+<meta property="og:description" content="Is tonight's light worth going out for? Golden hour, blue hour and the night sky at your spots, with the clouds checked.">
+<meta property="og:url" content="https://shrihari.me/halflight/">
+<meta property="og:image" content="https://shrihari.me/halflight/icon-1024.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="The Halflight app icon: a pixel-art sun setting under orange clouds">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Halflight: Golden &amp; Blue Hour">
+<meta name="twitter:description" content="Is tonight's light worth going out for? Golden hour, blue hour and the night sky at your spots, with the clouds checked.">
+<meta name="twitter:image" content="https://shrihari.me/halflight/icon-1024.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="strip"></div>
+<div class="sky" aria-hidden="true"></div>
+
 <main>
-<header><img src="icon.png" alt=""><div><h1>Halflight</h1><div class="muted">Golden hour, blue hour and the Milky Way, with the clouds checked.</div></div></header>
-<p>Halflight tells you, for each place you shoot, whether tonight's light is worth going out for. It works out golden hour, blue hour and dark-sky times on your iPhone, reads the cloud forecast at low, mid and high levels, and explains the sky in plain words.</p>
+<header class="hero wrap">
+  <img class="icon" src="icon.png" width="112" height="112" alt="Halflight app icon">
+  <h1>Halflight</h1>
+  <p class="pitch">Is tonight's light worth going out for? Halflight tells you, for every place you shoot.</p>
+  <a class="store px" href="https://apps.apple.com/app/id6840501758">Get it on the App Store</a>
+  <p class="note">For iPhone with iOS 18 or later. Free, with an optional Pro subscription.</p>
+</header>
 
-<h2>Help</h2>
-<div class="card">
-<p><strong>How are the times worked out?</strong><br>From published astronomy formulas, in each spot's own time zone. Golden hour runs from 6° above the horizon to 4° below; blue hour from 4° to 6° below; full dark starts at 18° below. Hills and buildings on your horizon aren't taken into account.</p>
-<p><strong>How good is the sky check?</strong><br>It reads Apple Weather's hourly cloud forecast around each golden hour. High, thin cloud tends to light up; thick low cloud blocks the sun. It's a forecast, so it can be wrong, and it's less certain more than 2 days ahead.</p>
-<p><strong>Why didn't I get an alert?</strong><br>"Only when it's good" alerts are checked in the background, and iOS decides exactly when that runs. Opening the app always gets the latest forecast.</p>
-<p><strong>How do I cancel or restore Halflight Pro?</strong><br>Cancel any time in the Settings app: tap your name, then Subscriptions. To restore on a new iPhone, open Halflight, go to Settings and tap Restore purchases.</p>
-</div>
+<section class="shots" aria-label="Screenshots">
+  <ul>
+    <li class="px"><img src="images/screen-1.png" width="1320" height="2868" alt="Halflight showing tonight's sky at a spot, with the verdict and the reason"></li>
+    <li class="px"><img src="images/screen-2.png" width="1320" height="2868" alt="Golden hour, blue hour and sunset times for a spot" loading="lazy" decoding="async"></li>
+    <li class="px"><img src="images/screen-3.png" width="1320" height="2868" alt="The sky outlook for the week ahead" loading="lazy" decoding="async"></li>
+    <li class="px"><img src="images/screen-4.png" width="1320" height="2868" alt="The night sky: full dark, the Moon and the Milky Way" loading="lazy" decoding="async"></li>
+  </ul>
+</section>
 
-<h2>Contact</h2>
-<p>Found a bug, have an idea, or need help with your subscription? Email <a href="mailto:halflight@shrihari.me?subject=Halflight">halflight@shrihari.me</a>.</p>
+<section class="wrap" aria-labelledby="what">
+  <h2 class="label" id="what">What it does</h2>
+  <div class="features">
+    <div class="feature">
+      <img class="px pixel" src="images/sq-golden.png" width="48" height="48" alt="">
+      <div><h3>Tonight, in plain words</h3>
+      <p>One clear answer for your spot, like "Good chance of color" or "Clear and dark", always with the reason. No mystery scores.</p></div>
+    </div>
+    <div class="feature">
+      <img class="px pixel" src="images/sq-blue.png" width="48" height="48" alt="">
+      <div><h3>Golden and blue hour</h3>
+      <p>Golden hour, blue hour, sunrise, sunset and full dark to the minute, worked out on your iPhone in each spot's own time zone.</p></div>
+    </div>
+    <div class="feature">
+      <img class="px pixel" src="images/sq-day.png" width="48" height="48" alt="">
+      <div><h3>A sky you can read</h3>
+      <p>A live pixel sky shows the sun, the Moon and the forecast clouds at low, mid and high levels. Slide through the day to watch the light change.</p></div>
+    </div>
+    <div class="feature">
+      <img class="px pixel" src="images/sq-night.png" width="48" height="48" alt="">
+      <div><h3>After dark</h3>
+      <p>When it gets fully dark, how bright the Moon is, and whether the stars will show. With Pro, when the Milky Way core is up.</p></div>
+    </div>
+  </div>
+</section>
 
-<p><a href="privacy/">Privacy policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a></p>
-<footer>Weather data by Apple Weather. Halflight is not affiliated with Apple.</footer>
+<section class="wrap" aria-labelledby="plans">
+  <h2 class="label" id="plans">Free and Pro</h2>
+  <div class="plans">
+    <div class="plan px">
+      <h3>Free</h3>
+      <p class="sub">Everything you need for tonight.</p>
+      <ul>
+        <li>Your location and one saved spot</li>
+        <li>Today's sky verdict, with the reason</li>
+        <li>Light times for any day</li>
+        <li>Sun and Moon directions on a map</li>
+        <li>Home Screen and Lock Screen widgets</li>
+        <li>A reminder before golden hour</li>
+      </ul>
+    </div>
+    <div class="plan pro px">
+      <h3>Pro</h3>
+      <p class="sub">7 days free on the yearly plan, then yearly or monthly. Cancel anytime.</p>
+      <ul>
+        <li>Unlimited spots</li>
+        <li>Sky verdicts for the week ahead</li>
+        <li>Alerts only when the sky looks good</li>
+        <li>Milky Way planner: core times, direction and the next good night</li>
+        <li>Sky verdicts and forecast clouds in your widgets</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="help">
+  <h2 class="label" id="help">Help</h2>
+  <details>
+    <summary>How do I switch or add spots?</summary>
+    <p>Tap the spot's name on the sky. From there you can pick a spot, add one, swipe to delete, or tap Edit to reorder.</p>
+  </details>
+  <details>
+    <summary>How are the times worked out?</summary>
+    <p>From published astronomy formulas, in each spot's own time zone. Golden hour runs from 6° above the horizon to 4° below, blue hour from 4° to 6° below, and full dark starts at 18° below. Hills and buildings on your horizon aren't taken into account.</p>
+  </details>
+  <details>
+    <summary>How good is the sky check?</summary>
+    <p>It reads Apple Weather's hourly cloud forecast at low, mid and high levels. High, thin cloud tends to light up; thick low cloud blocks the sun. At night it looks at cloud and the Moon. It's a forecast, so it can be wrong, and it's less certain more than 2 days ahead.</p>
+  </details>
+  <details>
+    <summary>Why didn't I get an alert?</summary>
+    <p>"Tell me when it's good" alerts are checked in the background, and iOS decides exactly when that runs. Opening the app always gets the latest forecast.</p>
+  </details>
+  <details>
+    <summary>How do I cancel or restore Halflight Pro?</summary>
+    <p>Cancel anytime in the Settings app: tap your name, then Subscriptions. To restore on a new iPhone, open Halflight, tap the settings button and tap Restore purchases.</p>
+  </details>
+  <p class="contact">Found a bug, have an idea, or need help with your subscription? Email <a href="mailto:halflight@shrihari.me?subject=Halflight">halflight@shrihari.me</a>.</p>
+</section>
 </main>
+
+<footer>
+  <div class="rule"></div>
+  <nav aria-label="Links">
+    <a href="privacy/">Privacy policy</a>
+    <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
+    <a href="mailto:halflight@shrihari.me?subject=Halflight">halflight@shrihari.me</a>
+  </nav>
+  <p>Forecasts in the app come from Apple Weather. Halflight is not affiliated with Apple.</p>
+</footer>
 </body>
 </html>
